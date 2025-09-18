@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Stacy | Web Developer</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body> 
+  <header class="header">
+    <h1 class="logo">Stacy</h1>
+    <nav class="nav">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact" class="contact-btn">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="home" class="home">
+    <div class="content">
+      <div class="text-box">
+        <h2>Hey I'm <span>Stacy</span></h2>
+        <h3>I'm a <span class="highlight">Web Developer</span></h3>
+        <p>
+          Welcome to my personal portfolio! I'm a Software Engineering student with a strong passion for both frontend and backend development. I specialize in building efficient, user-friendly web applications. I enjoy turning ideas into real solutions that solve everyday problems.
+        </p>
+        <div class="buttons">
+          <a href="Stacy Cv.pdf" target="_blank" id="downloadcv" class="btn">Download CV</a>
+          <a href="#contact" class="btn">Contact</a>
+        </div>
+        <div class="socials">
+          <a href="https://github.com/Ndeda-web" target="_blank"><i class="fab fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/stacy-ndeda" target="_blank"><i class="fab fa-linkedin"></i></a>
+          <a href="#"><i class="fab fa-twitter" ></i></a>
+        </div>
+      </div>
+      <div class="image-box">
+        <img class="image" src="profile pic.jpeg" alt="Profile Photo" />
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>
+      I am a Software Engineering student with a passion for web development. I have experience in both frontend and backend technologies, and I love creating efficient, user-friendly applications. My goal is to build solutions that make everyday tasks easier and more enjoyable.
+    </p>
+  </section>
+
+  <section id="skills" class="skills">
+    <h2>Skills</h2>
+    <div class="skill-list">
+      <div class="skill-item">
+        <i class="fab fa-html5"></i>
+        <h3>HTML</h3>
+      </div>
+      <div class="skill-item">
+        <i class="fab fa-css3-alt"></i>
+        <h3>CSS</h3>
+      </div>
+      <div class="skill-item">
+        <i class="fab fa-js"></i>
+        <h3>JavaScript</h3>
+      </div>
+      <div class="skill-item">
+        <i class="fab fa-react"></i>
+        <h3>React</h3>
+      </div>
+      <div class="skill-item">
+        <i class="fab fa-node-js"></i>
+        <h3>Node.js</h3>
+      </div>
+      <div class="skill-item">
+        <i class="fab fa-python"></i>
+        <h3>Python</h3>
+      </div>
+      <div class="skill-item">
+        <i class="fas fa-database"></i>
+        <h3>SQL</h3>
+      </div>
+      <div class="skill-item">
+        <i class="fas fa-server"></i>
+        <h3>Backend Development</h3>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="projects">
+    <h2>Projects</h2>
+    <div class="project-list">
+      <div class="project-item">
+        <h3>Project One</h3>
+        <p>A web application that helps users manage their tasks efficiently.</p>
+      </div>
+      <div class="project-item">
+        <h3>Project Two</h3>
+        <p>An e-commerce site built with React and Node.js.</p>
+      </div>
+      <div class="project-item">
+        <h3>Project Three</h3>
+        <p>A hospital system.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <form action="contact.php" method="post">
+      <div class="form-group">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required />
+      </div>
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required />
+      </div>
+      <div class="form-group">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+      </div>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; 2023 Stacy. All rights reserved.</p>
+    <div class="socials">
+      <a href="#"><i class="fab fa-github"></i></a>
+      <a href="#"><i class="fab fa-linkedin"></i></a>
+      <a href="#"><i class="fab fa-twitter"></i></a>
+    </div>
+  </footer>
+
+ <script src="script.js"></script>
+
+  
+</body>
+</html>
